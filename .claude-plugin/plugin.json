@@ -1,0 +1,10 @@
+{
+  "name": "director-mode",
+  "version": "1.0.0",
+  "description": "Turn Claude into a video studio: ads, UGC, reels, launch films, explainers, one-takes and remakes, made end to end through the Kenerate AI MCP (70+ video models, ElevenLabs voices, music, SFX). Shows the credit cost before every paid step.",
+  "author": { "name": "Kenerate AI", "url": "https://kenerateai.com" },
+  "homepage": "https://github.com/pranavajay1812-star/director-mode",
+  "repository": "https://github.com/pranavajay1812-star/director-mode",
+  "license": "MIT",
+  "keywords": ["video", "ai-video", "video-generation", "ugc", "reels", "ads", "explainer", "motion-graphics", "mcp", "kenerate", "elevenlabs", "seedance", "happywan"]
+}

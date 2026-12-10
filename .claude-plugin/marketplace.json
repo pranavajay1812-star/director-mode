@@ -1,0 +1,15 @@
+{
+  "name": "director-mode",
+  "owner": { "name": "Kenerate AI", "url": "https://kenerateai.com" },
+  "metadata": { "description": "Director Mode: a video skill pack for Claude Code and Claude, powered by the Kenerate AI MCP." },
+  "plugins": [
+    {
+      "name": "director-mode",
+      "source": "./",
+      "description": "13 video skills (director, ugc-ad, ads-marketing, hooks, reels, product-launch, explainer, motion-type, one-take, reverse-video, genjutsu, sound-design, video-edit) plus kenerate-connect, and the Kenerate MCP connection.",
+      "version": "1.0.0",
+      "category": "media",
+      "tags": ["video", "ai-video", "mcp"]
+    }
+  ]
+}
